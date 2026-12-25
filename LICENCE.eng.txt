@@ -1,0 +1,17 @@
+SOFTWARE LICENSE AGREEMENT FOR "WeatherBot"
+
+Copyright (c) 2024 Kirich08
+
+This Software License Agreement ("WeatherBot Software License") grants the end-user the right to use the "WeatherBot" software under the following terms:
+
+Right of Use: The user is permitted to use, copy, and modify the Software solely for personal or work-related purposes.
+
+Restrictions on Distribution: The user is not permitted to resell, distribute, lease, license, or otherwise transfer the Software to third parties for commercial or non-commercial purposes.
+
+Restrictions on Commercial Use: The user is not allowed to use the Software for profit-making purposes, except for their own needs within the company or organization in which they work.
+
+Copyrights: All rights to the Software, including modifications and adaptations, belong to Kirich08. The user must retain all copyright notices included in the Software.
+
+Disclaimer of Liability: The Software is provided "as is" without any warranties. Kirich08 is not liable for any losses or damages resulting from the use of the Software.
+
+For further information, please contact via GitHub: https://github.com/Kirich08
